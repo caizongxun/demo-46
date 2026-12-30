@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="vault-graphite">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>24/7 Dispatch — Ward & Tumbler</title>
+  <meta name="description" content="Ward &amp; Tumbler Locksmiths — Precision architectural security hardware, ANSI Grade 1 deadbolts, master key systems, and 24/7 Chicago lockout dispatch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("wt_theme_v1");
+        if (t === "vault-graphite" || t === "brass-atelier" || t === "arctic-steel") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Ward and Tumbler Home">
+        <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="11.5" r="7.5"></circle><circle cx="12" cy="10.2" r="2.2" fill="currentColor" stroke="none"></circle><path d="M10.7 11.8 L9.6 17.2 H14.4 L13.3 11.8 Z" fill="currentColor" stroke="none"></path></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Ward &amp; Tumbler</span>
+          <span class="brand-sub">Licensed Locksmiths · Chicago</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html"><span class="mono" style="color:var(--accent);">01</span> Overview</a>
+        <a href="security.html"><span class="mono" style="color:var(--accent);">02</span> Security & Pricing</a>
+        <a href="dispatch.html" aria-current="page"><span class="mono" style="color:var(--accent);">03</span> 24/7 Dispatch</a>
+      </nav>
+      <div class="theme-bar" role="group" aria-label="Theme finish">
+        <button type="button" class="theme-btn" data-theme-pick="vault-graphite" aria-pressed="true"><span class="dot dot-vault" aria-hidden="true"></span>Vault</button>
+        <button type="button" class="theme-btn" data-theme-pick="brass-atelier" aria-pressed="false"><span class="dot dot-brass" aria-hidden="true"></span>Brass</button>
+        <button type="button" class="theme-btn" data-theme-pick="arctic-steel" aria-pressed="false"><span class="dot dot-steel" aria-hidden="true"></span>Steel</button>
+      </div>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav" aria-label="Mobile pages">
+          <a href="index.html"><span>Overview</span><span class="mono">01</span></a>
+          <a href="security.html"><span>Security & Pricing</span><span class="mono">02</span></a>
+          <a href="dispatch.html"><span>24/7 Dispatch</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-themes" role="group" aria-label="Mobile theme">
+          <button type="button" class="theme-btn" data-theme-pick="vault-graphite" aria-pressed="true"><span class="dot dot-vault" aria-hidden="true"></span>Vault</button>
+          <button type="button" class="theme-btn" data-theme-pick="brass-atelier" aria-pressed="false"><span class="dot dot-brass" aria-hidden="true"></span>Brass</button>
+          <button type="button" class="theme-btn" data-theme-pick="arctic-steel" aria-pressed="false"><span class="dot dot-steel" aria-hidden="true"></span>Steel</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">03 / 24/7 Mobile Security Dispatch</span>
+            <h1 class="section-title">Dispatch a Licensed Chicago Locksmith</h1>
+          </div>
+          <p class="section-desc">Every technician carries state license ID #192-004819 and verifies proof of occupancy before unlocking any residence or vehicle.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel">
+            <span class="mono" style="color: var(--accent);">Fulton Market Dispatch Desk</span>
+            <h2 class="div-title" style="font-size:1.45rem;">Ward &amp; Tumbler Locksmiths</h2>
+            <p class="div-text">614 W Fulton Market, Chicago, IL 60661<br>dispatch@wardandtumbler.example · (312) 555-0188</p>
+            <div style="border-top:1px solid var(--border); padding-top:14px;">
+              <span class="ctrl-label">Select Dispatch Priority</span>
+              <div style="display:flex; flex-direction:column; gap:8px;">
+                <button type="button" class="pick-btn" data-urg-mode="Emergency Lockout (25 Min ETA)" aria-pressed="true">Emergency Lockout<span class="pick-sub">Immediate nearest van · ~25 min ETA</span></button>
+                <button type="button" class="pick-btn" data-urg-mode="Same-Day Rekey &amp; Hardware" aria-pressed="false">Same-Day Rekey &amp; Hardware<span class="pick-sub">2-hour arrival window today</span></button>
+                <button type="button" class="pick-btn" data-urg-mode="Commercial Site Survey" aria-pressed="false">Commercial Master Key Survey<span class="pick-sub">Scheduled blueprint &amp; door audit</span></button>
+              </div>
+            </div>
+          </div>
+
+          <form id="lockDispatchForm" class="panel panel-strong" novalidate>
+            <div id="carriedDispatchBox" class="brief-box">Loading security quote...</div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="lName">Full Name *</label>
+                <input id="lName" type="text" autocomplete="name" placeholder="Daniel Reyes" required>
+              </div>
+              <div class="field">
+                <label for="lPhone">Mobile Phone *</label>
+                <input id="lPhone" type="tel" autocomplete="tel" placeholder="(312) 555-0144" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="lAddr">Chicago Address or Neighborhood &amp; ZIP *</label>
+              <input id="lAddr" type="text" placeholder="West Loop, 60607" required>
+            </div>
+            <div class="field">
+              <label for="lNotes">Door / Lock Notes</label>
+              <textarea id="lNotes" placeholder="Mortise lock, deadbolt brand, vehicle make/year, or buzzer code..."></textarea>
+            </div>
+            <label class="check-row" for="lVerify">
+              <input id="lVerify" type="checkbox">
+              <span>I understand a valid photo ID &amp; proof of occupancy/ownership is required on-site for all lockout and key origination services.</span>
+            </label>
+            <div id="lockErr" class="err-box" role="alert" hidden></div>
+            <div id="lockOk" class="ok-box" role="status" hidden></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Mobile Dispatch</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ward &amp; Tumbler Locksmiths LLC. IL License #192-004819.</span>
+      <span class="mono">Loop · West Loop · Lincoln Park · Evanston</span>
+    </div>
+  </footer>
+  <script src="assets/images_data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

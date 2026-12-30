@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="vault-graphite">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Audit & Pricing — Ward & Tumbler</title>
+  <meta name="description" content="Ward &amp; Tumbler Locksmiths — Precision architectural security hardware, ANSI Grade 1 deadbolts, master key systems, and 24/7 Chicago lockout dispatch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("wt_theme_v1");
+        if (t === "vault-graphite" || t === "brass-atelier" || t === "arctic-steel") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Ward and Tumbler Home">
+        <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="11.5" r="7.5"></circle><circle cx="12" cy="10.2" r="2.2" fill="currentColor" stroke="none"></circle><path d="M10.7 11.8 L9.6 17.2 H14.4 L13.3 11.8 Z" fill="currentColor" stroke="none"></path></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Ward &amp; Tumbler</span>
+          <span class="brand-sub">Licensed Locksmiths · Chicago</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html"><span class="mono" style="color:var(--accent);">01</span> Overview</a>
+        <a href="security.html" aria-current="page"><span class="mono" style="color:var(--accent);">02</span> Security & Pricing</a>
+        <a href="dispatch.html"><span class="mono" style="color:var(--accent);">03</span> 24/7 Dispatch</a>
+      </nav>
+      <div class="theme-bar" role="group" aria-label="Theme finish">
+        <button type="button" class="theme-btn" data-theme-pick="vault-graphite" aria-pressed="true"><span class="dot dot-vault" aria-hidden="true"></span>Vault</button>
+        <button type="button" class="theme-btn" data-theme-pick="brass-atelier" aria-pressed="false"><span class="dot dot-brass" aria-hidden="true"></span>Brass</button>
+        <button type="button" class="theme-btn" data-theme-pick="arctic-steel" aria-pressed="false"><span class="dot dot-steel" aria-hidden="true"></span>Steel</button>
+      </div>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav" aria-label="Mobile pages">
+          <a href="index.html"><span>Overview</span><span class="mono">01</span></a>
+          <a href="security.html"><span>Security & Pricing</span><span class="mono">02</span></a>
+          <a href="dispatch.html"><span>24/7 Dispatch</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-themes" role="group" aria-label="Mobile theme">
+          <button type="button" class="theme-btn" data-theme-pick="vault-graphite" aria-pressed="true"><span class="dot dot-vault" aria-hidden="true"></span>Vault</button>
+          <button type="button" class="theme-btn" data-theme-pick="brass-atelier" aria-pressed="false"><span class="dot dot-brass" aria-hidden="true"></span>Brass</button>
+          <button type="button" class="theme-btn" data-theme-pick="arctic-steel" aria-pressed="false"><span class="dot dot-steel" aria-hidden="true"></span>Steel</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">02 / Interactive Security Analyzer</span>
+            <h1 class="section-title">ANSI / BHMA Door Security Audit</h1>
+          </div>
+          <p class="section-desc">Evaluate your current door lock hardware and key-control requirements to get an instant vulnerability rating and upgrade specification.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel">
+            <div>
+              <span class="ctrl-label">1. Entry Door Type</span>
+              <div class="grid-2">
+                <button type="button" class="pick-btn" data-door="front" aria-pressed="true">Front Solid-Core<span class="pick-sub">Primary residential</span></button>
+                <button type="button" class="pick-btn" data-door="commercial" aria-pressed="false">Commercial Storefront<span class="pick-sub">Aluminum / steel glass</span></button>
+                <button type="button" class="pick-btn" data-door="multi" aria-pressed="false">Multi-Unit Building<span class="pick-sub">Shared vestibule</span></button>
+                <button type="button" class="pick-btn" data-door="side" aria-pressed="false">Garage / Side Entry<span class="pick-sub">Secondary access</span></button>
+              </div>
+            </div>
+            <div>
+              <span class="ctrl-label">2. Existing Lock Hardware</span>
+              <div class="grid-2">
+                <button type="button" class="pick-btn" data-hw="knob" aria-pressed="false">Keyed Knob Only<span class="pick-sub">No deadbolt throw</span></button>
+                <button type="button" class="pick-btn" data-hw="grade3" aria-pressed="true">Grade 3 Deadbolt<span class="pick-sub">Builder-grade box store</span></button>
+                <button type="button" class="pick-btn" data-hw="grade2" aria-pressed="false">Grade 2 Deadbolt<span class="pick-sub">Mid-tier residential</span></button>
+                <button type="button" class="pick-btn" data-hw="grade1" aria-pressed="false">Grade 1 / Mortise<span class="pick-sub">Heavy commercial spec</span></button>
+              </div>
+            </div>
+            <div>
+              <span class="ctrl-label">3. Key Control Priority</span>
+              <div class="grid-3">
+                <button type="button" class="pick-btn" data-kc="standard" aria-pressed="false">Standard Keys<span class="pick-sub">Easy spares</span></button>
+                <button type="button" class="pick-btn" data-kc="restricted" aria-pressed="true">Do-Not-Duplicate<span class="pick-sub">Patented keyway</span></button>
+                <button type="button" class="pick-btn" data-kc="master" aria-pressed="false">Master Key<span class="pick-sub">Multi-tier access</span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel panel-strong" aria-live="polite">
+            <span id="auditBadge" class="grade-badge grade-vuln">VULNERABLE — GRADE 3 / BASIC LATCH</span>
+            <div>
+              <span class="mono" style="color: var(--fg-muted);">Recommended Hardware Spec</span>
+              <div id="auditRec" style="font-family:var(--font-display); font-size:1.35rem; font-weight:700; margin-top:4px;">Install Hardened Grade 1 Deadbolt + 3-in Security Strike Plate</div>
+            </div>
+            <p id="auditResist" class="div-text"></p>
+            <button type="button" id="loadAuditBtn" data-rec-svc="grade1" class="btn btn-primary" style="width:100%;">Load Recommendation Into Quote Estimator →</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="quoteTool" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">Tool 02 / Flat-Rate Locksmith Estimator</span>
+            <h2 class="section-title">Rekey, Lockout &amp; Hardware Quote</h2>
+          </div>
+          <p class="section-desc">Configure service type, cylinder count, and arrival window to preview upfront Chicago flat-rate pricing before dispatching a van.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel">
+            <div>
+              <span class="ctrl-label">1. Service Needed</span>
+              <div class="grid-2">
+                <button type="button" class="pick-btn" data-svc="lockout" aria-pressed="false">Emergency Lockout<span class="pick-sub">Non-destructive entry</span></button>
+                <button type="button" class="pick-btn" data-svc="rekey" aria-pressed="true">Whole-Home Rekey<span class="pick-sub">New pins &amp; keys</span></button>
+                <button type="button" class="pick-btn" data-svc="grade1" aria-pressed="false">Grade 1 Hardware<span class="pick-sub">Supply &amp; install</span></button>
+                <button type="button" class="pick-btn" data-svc="autofob" aria-pressed="false">Auto Smart Key / Fob<span class="pick-sub">Cut &amp; program</span></button>
+                <button type="button" class="pick-btn" data-svc="masterkey" aria-pressed="false">Master Key System<span class="pick-sub">Commercial hierarchy</span></button>
+              </div>
+            </div>
+            <div>
+              <span class="ctrl-label">2. Cylinder / Door Count</span>
+              <div class="grid-2">
+                <button type="button" class="pick-btn" data-doors="1" aria-pressed="false">1 Door / Vehicle</button>
+                <button type="button" class="pick-btn" data-doors="2-3" aria-pressed="true">2–3 Cylinders</button>
+                <button type="button" class="pick-btn" data-doors="4-6" aria-pressed="false">4–6 Cylinders</button>
+                <button type="button" class="pick-btn" data-doors="7-12" aria-pressed="false">7–12 Commercial</button>
+              </div>
+            </div>
+            <div>
+              <span class="ctrl-label">3. Service Timing</span>
+              <div class="grid-3">
+                <button type="button" class="pick-btn" data-timing="business" aria-pressed="true">Business Hrs<span class="pick-sub">+$0</span></button>
+                <button type="button" class="pick-btn" data-timing="evening" aria-pressed="false">Eve / Wknd<span class="pick-sub">+$55</span></button>
+                <button type="button" class="pick-btn" data-timing="latenight" aria-pressed="false">Late-Night<span class="pick-sub">+$95</span></button>
+              </div>
+            </div>
+            <div>
+              <span class="ctrl-label">4. Security Upgrades</span>
+              <div style="display:flex; flex-direction:column; gap:8px;">
+                <button type="button" class="addon-row" data-addon="restricted" aria-pressed="true"><span>Restricted Do-Not-Duplicate Keyway</span><span class="mono tabular">+$75</span></button>
+                <button type="button" class="addon-row" data-addon="strike" aria-pressed="true"><span>3-Inch Reinforced Steel Strike Plate</span><span class="mono tabular">+$45</span></button>
+                <button type="button" class="addon-row" data-addon="extrakeys" aria-pressed="false"><span>4 Extra Factory-Cut Tested Keys</span><span class="mono tabular">+$28</span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel panel-strong" aria-live="polite">
+            <span class="mono" style="color: var(--accent);">Estimated Flat-Rate Total</span>
+            <div id="quotePrice" class="big-price tabular">$340 – $400</div>
+            <p id="quoteSub" class="div-text">Precision Pin-Tumbler Rekey · 2–3 Cylinder(s) · Business Hours</p>
+            <div class="spec-pair">
+              <div><span class="mono" style="color: var(--fg-muted); display:block;">Response Window</span><strong id="quoteEta">Same-Day 60–90 Min</strong></div>
+              <div><span class="mono" style="color: var(--fg-muted); display:block;">Entry Policy</span><strong>Pick-First Non-Destructive</strong></div>
+            </div>
+            <a id="proceedDispatchBtn" class="btn btn-primary" href="dispatch.html" style="width:100%;">Proceed to 24/7 Dispatch with Quote →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ward &amp; Tumbler Locksmiths LLC. IL License #192-004819.</span>
+      <span class="mono">Loop · West Loop · Lincoln Park · Evanston</span>
+    </div>
+  </footer>
+  <script src="assets/images_data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
